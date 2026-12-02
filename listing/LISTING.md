@@ -206,3 +206,7 @@ Updated for Polestar 0.4.3. Blackrock Spire no longer sends you to Duke Hydraxis
 ## Changelog for 2.29.3
 
 Updated for Polestar 0.4.4, whose quest data lists more of Forever's quest objectives; the guides now follow them. Maraudon: the Vial of Earth Song Water for Rot and Regret ticks off as soon as you have it (it was tied to the quest-log line for Woodwyrd), and Powering the Pylons has a step of its own after Mordent Evenshade gives it: the Mana Sieve, then the Pile of Pylon Parts at the western and eastern pylons. Alcaz Prison: The Secret Prison, No Orc Left Behind and The Honor of the Kor'kron show their quest-log lines before you hand them in. The Deadmines (Alliance): Alba Fairmoon's Destruction in Deadmines waits until the detonation counts before you go back to her.
+
+## Changelog for 2.29.4
+
+Maraudon: Powering the Pylons' Mana Sieve step now leads the arrow to the altar in the temple of Shen'dralas wherever the guide is built; in 2.29.3 the site's build had no place for it.
