@@ -212,6 +212,7 @@ step Alba Fairmoon
 
 step The Detonator
   interact 581792 quest 92819.1
+  complete 92819 @38.72,83.6
 
 step Alba Fairmoon
   turnin 92819

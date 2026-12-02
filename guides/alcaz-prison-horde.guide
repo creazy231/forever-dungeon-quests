@@ -87,6 +87,7 @@ step Tidemistress Ca'zass
 
 step Commander Folkar
   tip The client's journal ties him to Katerina the Cleaner, the third boss.
+  complete 95309 @75.4,13.9 group 5
   turnin 95309 @75.4,13.9
   accept 95454 @75.4,13.9
 
@@ -104,6 +105,7 @@ step Mason Connery
 
 step Blazeroar
   tip The last boss. The client's journal ties The Honor of the Kor'kron to him: what became of King Varian, back to Folkar.
+  complete 95454 @75.4,13.9 group 5
   turnin 95454 @75.4,13.9
   accept 96369 @75.4,13.9
 

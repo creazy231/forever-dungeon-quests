@@ -114,6 +114,7 @@ step Mason Connery
 step Blazeroar
   tip The last boss. He drops Zarla's Journal. The client's journal ties The Secret Prison to him: at a window, you learn the King's fate.
   collect 276890 quest 96772.1 @75.4,13.9 group 5
+  complete 95262 @75.4,13.9 group 5
   turnin 95262 @75.4,13.9
   accept 95263 @75.4,13.9
 

@@ -118,6 +118,11 @@ step Mordent Evenshade
   turnin 96010
   accept 96018
 
+step Powering the Pylons
+  collect 255662 quest 96018.1
+  use 271882 quest 96018.2 @43.68,34.74
+  use 271882 quest 96018.3 @73.62,23.07
+
 step Mordent Evenshade
   turnin 96018
   accept 93016
@@ -199,7 +204,7 @@ step Celebras the Redeemed
 
 step The Earth Song Splash
   tip An Earth Song Splash gives the Vial of Earth Song Water for Woodwyrd.
-  collect 258296 quest 93404.2 @29.1,62.5 group 5
+  collect 258296 quest 93404.1 @29.1,62.5 group 5
 
 step Princess Theradras
   tip The last encounter in the client's journal, after Landslide and Rotgrip. Zaetar's Spirit gives Seed of Life.

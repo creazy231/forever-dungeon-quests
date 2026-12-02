@@ -53,7 +53,6 @@ return {
 	["The fourth boss in the client's journal. He drops the {item:274029}."] = "O quarto chefe do diário de masmorras do jogo. Ele deixa cair {item:274029}.",
 
 	-- Step 13: Blazeroar
-	["Blazeroar"] = "Blazeroar",
 	-- {item:276890} Zarla's Journal · {quest:95262} The Secret Prison
 	["The last boss. He drops {item:276890}. The client's journal ties {quest:95262} to him: at a window, you learn the King's fate."] = "O último chefe. Ele deixa cair {item:276890}. O diário de masmorras do jogo liga {quest:95262} a ele: numa janela, você descobre o destino do Rei.",
 
@@ -64,4 +63,7 @@ return {
 
 	-- Step 15: Sully McCleary
 	["Back in Theramore."] = "De volta a Theramore.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["Blazeroar"] = "Blazeroar",
 }

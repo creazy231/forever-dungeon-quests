@@ -46,7 +46,6 @@ return {
 	["The fourth boss in the client's journal. He drops the {item:274029}."] = "O quarto chefe do diário de masmorras do jogo. Ele deixa cair {item:274029}.",
 
 	-- Step 11: Blazeroar
-	["Blazeroar"] = "Blazeroar",
 	-- {quest:95454} The Honor of the Kor'kron
 	["The last boss. The client's journal ties {quest:95454} to him: what became of King Varian, back to Folkar."] = "O último chefe. O diário de masmorras do jogo liga {quest:95454} a ele: o que aconteceu com o Rei Varian, de volta a Folkar.",
 
@@ -58,4 +57,7 @@ return {
 	-- Step 15: Connery's Trunk
 	-- {zone:1436} Westfall
 	["In {zone:1436}: Alliance country, mind its guards on the way."] = "Em {zone:1436}: território da Aliança, cuidado com os guardas no caminho.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["Blazeroar"] = "Blazeroar",
 }
