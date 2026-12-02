@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:978} Zul'Farrak
-	["{area:978} (Alliance)"] = "{area:978} (Aliança)",
-	-- {area:978} Zul'Farrak
 	["Every Alliance quest of {area:978} in one run, lead-ins included."] = "Todas as missões da Aliança de {area:978} numa única passagem, com as preliminares.",
 
 	-- Step 1: Jennea Cannon
@@ -97,4 +95,7 @@ return {
 
 	-- Step 42: Thadius Grimshade
 	["Then wait until Grimshade performs the ritual of divination."] = "Depois espere até Grimshade realizar o ritual de adivinhação.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:978} (Alliance)"] = "{area:978} (Aliança)",
 }

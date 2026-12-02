@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:2797} Blackfathom Deeps
-	["{area:2797} (Horde)"] = "{area:2797} (Horda)",
-	-- {area:2797} Blackfathom Deeps
 	["Every Horde quest of {area:2797} in one run, lead-in included."] = "Todas as missões da Horda de {area:2797} numa só passagem, com a de introdução.",
 
 	-- Step 2: Je'neu Sancrea
@@ -47,4 +45,7 @@ return {
 	["The sixth boss in the client's journal, after {npc:4830}; {npc:4829} comes last. Kelris' head is for {npc:9087}. {quest:6922}, a boss off the journal's line, may drop a {item:16782}, which starts a quest."] = "O sexto chefe do diário de masmorras do jogo, depois de {npc:4830}; {npc:4829} vem por último. A cabeça de Kelris é para {npc:9087}. {quest:6922}, um chefe fora da linha do diário, pode deixar cair {item:16782}, que inicia uma missão.",
 	-- {item:16782} Strange Water Globe · {quest:6922} Baron Aquanis
 	["The {item:16782}, if you meet {quest:6922}."] = "{item:16782}, se você encontrar {quest:6922}.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:2797} (Horde)"] = "{area:2797} (Horda)",
 }

@@ -7,7 +7,8 @@
 -- The comments are rewritten by sync.
 return {
 	-- Guide
-	["City of Dalaran (Horde)"] = "Cidade de Dalaran (Horda)",
+	-- was: ["City of Dalaran (Horde)"] = "Cidade de Dalaran (Horda)"
+	["City of Dalaran"] = "Cidade de Dalaran",
 	["Every Horde quest of the City of Dalaran in one run, lead-ins included."] = "Todas as missões da Horda da Cidade de Dalaran numa só passagem, com as de introdução.",
 
 	-- Step 1: Doctor Martin Felben
@@ -52,11 +53,14 @@ return {
 	["On my run, {npc:247032}, the {npc:245999}, the {npc:246003}, the {npc:14689} and the {npc:246017} came before him. He drops the {item:251961}."] = "Na minha passagem, {npc:247032}, {npc:245999}, {npc:246003}, {npc:14689} e {npc:246017} vieram antes dele. Ele deixa cair {item:251961}.",
 
 	-- Step 15: The Founding of Dalaran
-	-- {object:656681} Dalaran Tome · {npc:246008} Mana Devourer
+	-- {object:656681} Dalaran Tome (no name in this language: may be words) · {npc:246008} Mana Devourer
 	["A {object:656681} holds it. On my run it came after the Shade, before the {npc:246008}."] = "Fica em {object:656681}. Na minha passagem, veio depois da Sombra, antes de {npc:246008}.",
 
 	-- Step 16: Before you leave
 	["Before you leave"] = "Antes de sair",
 	-- {npc:246008} Mana Devourer
 	["Whatever is still short of the six Sentry Cores, finish it before you go. The {npc:246008} was the last boss on my run."] = "O que ainda faltar dos seis Núcleos de Sentinela, termine antes de ir embora. {npc:246008} foi o último chefe na minha passagem.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["City of Dalaran (Horde)"] = "Cidade de Dalaran (Horda)",
 }

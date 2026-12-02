@@ -7,8 +7,6 @@
 -- The comments are rewritten by sync.
 return {
 	-- Guide
-	-- {area:2279} Stratholme
-	["{area:2279} (Alliance)"] = "{area:2279} (Aliança)",
 	-- {area:2279} Stratholme · {npc:11035} Betina Bigglezink
 	["Every Alliance quest of {area:2279}, with the second run {npc:11035}'s and the Duke's chains need."] = "Todas as missões da Aliança de {area:2279}, com a segunda passagem que as cadeias de {npc:11035} e do Duque exigem.",
 
@@ -39,7 +37,7 @@ return {
 	-- Step 18: To Stratholme
 	-- {area:2279} Stratholme
 	["To {area:2279}"] = "Para {area:2279}",
-	-- {object:175444} Main Gate · {object:175440} Elders' Square
+	-- {object:175444} Main Gate (no name in this language: may be words) · {object:175440} Elders' Square (no name in this language: may be words)
 	["Two sides for five players of level 58 to 60: the {object:175444} here, and the Service Gate at the {object:175440} service entrance, where the guide sends you for the Scourge half."] = "Dois lados para cinco jogadores de nível 58 a 60: {object:175444} aqui, e o Portão de Serviço na entrada de serviço de {object:175440}, para onde o guia envia você na metade do Flagelo.",
 
 	-- Step 19: Flesh, holy water and souls
@@ -59,7 +57,7 @@ return {
 
 	-- Step 22: Balnazzar
 	["Balnazzar"] = "Balnazzar",
-	-- {object:175444} Main Gate · {quest:5262} The Truth Comes Crashing Down · {quest:5251} The Archivist
+	-- {object:175444} Main Gate (no name in this language: may be words) · {quest:5262} The Truth Comes Crashing Down · {quest:5251} The Archivist
 	["The last of the {object:175444}'s encounters in the client's journal. Keep his head: it starts {quest:5262} once {quest:5251} is handed in."] = "O último dos encontros de {object:175444} no diário de masmorras do jogo. Guarde a cabeça dele: ela inicia {quest:5262} depois que {quest:5251} for entregue.",
 
 	-- Step 23: Of Love and Family
@@ -97,4 +95,7 @@ return {
 	-- Step 43: Myranda the Hag
 	-- {area:196} Uther's Tomb · {item:14872} Tirion's Gift
 	["At {area:196}. Show her {item:14872}."] = "Em {area:196}. Mostre a ela {item:14872}.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:2279} (Alliance)"] = "{area:2279} (Aliança)",
 }

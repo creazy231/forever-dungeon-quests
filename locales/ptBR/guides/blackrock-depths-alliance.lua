@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:1584} Blackrock Depths
-	["{area:1584} (Alliance)"] = "{area:1584} (Aliança)",
-	-- {area:1584} Blackrock Depths
 	["Every Alliance quest of {area:1584}, with the second run Magni's and Windsor's chains need."] = "Todas as missões da Aliança de {area:1584}, com a segunda passagem de que as cadeias de Magni e Windsor precisam.",
 
 	-- Step 1: Royal Historian Archesonus
@@ -46,7 +44,7 @@ return {
 
 	-- Step 28: Fanny packs
 	["Fanny packs"] = "Pochetes",
-	-- {object:147516} Dark Iron
+	-- {object:147516} Dark Iron (no name in this language: may be words)
 	-- plural, as words: Dark Iron Fanny Packs = {item:11468} Dark Iron Fanny Pack
 	["The {object:147516} dwarves inside drop Dark Iron Fanny Packs."] = "Os anões {object:147516} lá dentro deixam cair Pochetes Ferro Negro.",
 
@@ -108,4 +106,7 @@ return {
 
 	-- Step 57: Emperor Dagran Thaurissan
 	["The last encounter in the client's journal."] = "O último encontro do diário de masmorras do jogo.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:1584} (Alliance)"] = "{area:1584} (Aliança)",
 }

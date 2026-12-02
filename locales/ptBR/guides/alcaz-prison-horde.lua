@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:16620} Alcaz Prison
-	["{area:16620} (Horde)"] = "{area:16620} (Horda)",
-	-- {area:16620} Alcaz Prison
 	["Every Horde quest of {area:16620} in one run, lead-ins included."] = "Todas as missões da Horda de {area:16620} numa só passagem, com as de introdução.",
 
 	-- Step 1: Nazeer Bloodpike
@@ -60,4 +58,5 @@ return {
 
 	-- No longer in the guide (its English changed or it went away): reuse or delete.
 	-- ["Blazeroar"] = "Blazeroar",
+	-- ["{area:16620} (Horde)"] = "{area:16620} (Horda)",
 }

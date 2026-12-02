@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:796} Scarlet Monastery
-	["{area:796} (Alliance)"] = "{area:796} (Aliança)",
-	-- {area:796} Scarlet Monastery
 	["Every Alliance quest of {area:796}'s wings, lead-ins included."] = "Todas as missões da Aliança das alas de {area:796} de uma só vez, com as missões iniciais.",
 
 	-- Step 1: Brother Crowley
@@ -49,4 +47,7 @@ return {
 	-- Step 21: Items of Power
 	-- {item:1529} Jade · {item:7272} Bolt Charged Bramble
 	["One {item:1529} (many mobs drop it now and then) and the {item:7272}."] = "Um {item:1529} (muitos monstros o deixam cair de vez em quando) e {item:7272}.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:796} (Alliance)"] = "{area:796} (Aliança)",
 }

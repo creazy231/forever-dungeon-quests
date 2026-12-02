@@ -7,8 +7,6 @@
 -- The comments are rewritten by sync.
 return {
 	-- Guide
-	-- {area:17780} Krol'dok Stronghold
-	["{area:17780} (Horde)"] = "{area:17780} (Horda)",
 	-- {area:17780} Krol'dok Stronghold · {zone:2548} Riverglades
 	["Every Horde quest of {area:17780} in one run, with the {zone:2548} chain that opens them."] = "Todas as missões da Horda de {area:17780} de uma só vez, com a cadeia de {zone:2548} que as abre.",
 
@@ -74,4 +72,7 @@ return {
 	-- {item:4304} Thick Leather
 	-- plural, as words: Iron Bars = {item:3575} Iron Bar
 	["Buy the {item:4304} and the Iron Bars at the Auction House, unless you have them."] = "Compre {item:4304} e as Barras de Ferro na Casa de Leilões, a menos que já as tenha.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:17780} (Horde)"] = "{area:17780} (Horda)",
 }

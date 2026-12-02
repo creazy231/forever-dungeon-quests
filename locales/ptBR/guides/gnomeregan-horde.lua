@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:133} Gnomeregan
-	["{area:133} (Horde)"] = "{area:133} (Horda)",
-	-- {area:133} Gnomeregan
 	["Every Horde quest of {area:133} in one run."] = "Todas as missões da Horda de {area:133} de uma só vez.",
 
 	-- Step 1: Nogg
@@ -66,4 +64,7 @@ return {
 	-- Step 20: Nogg's Ring Redo
 	-- {npc:3412} Nogg · {item:2842} Silver Bar · {item:1206} Moss Agate
 	["{npc:3412} wants a {item:2842}, a {item:1206} and thirty silver coins with the ring."] = "{npc:3412} quer {item:2842}, {item:1206} e trinta pratas junto com o anel.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:133} (Horde)"] = "{area:133} (Horda)",
 }

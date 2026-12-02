@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:1517} Uldaman
-	["{area:1517} (Alliance)"] = "{area:1517} (Aliança)",
-	-- {area:1517} Uldaman
 	["Every Alliance quest of {area:1517} in one run, lead-ins included."] = "Todas as missões da Aliança de {area:1517} numa única passagem, com as preliminares.",
 
 	-- Step 1: Prospector Stormpike
@@ -120,4 +118,7 @@ return {
 	-- Step 59: Mana Surges
 	-- {quest:1957} Mana Surges
 	["Kill twelve {quest:1957} in the time allowed."] = "Mate doze {quest:1957} no tempo permitido.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:1517} (Alliance)"] = "{area:1517} (Aliança)",
 }

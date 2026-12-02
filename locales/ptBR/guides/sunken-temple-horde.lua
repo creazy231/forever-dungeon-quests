@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:1417} Sunken Temple
-	["{area:1417} (Horde)"] = "{area:1417} (Horda)",
-	-- {area:1417} Sunken Temple
 	["Every Horde quest of the {area:1417} in one run, class quests and lead-ins included."] = "Todas as missões da Horda de {area:1417} numa única passagem, com as missões de classe e as preliminares.",
 
 	-- Step 1: Ormak Grimshot
@@ -101,4 +99,7 @@ return {
 	-- Step 83: Bloodpetal Sprouts
 	-- plural, as words: Bloodpetal Sprouts = {item:11315} Bloodpetal Sprout
 	["Bloodpetal Sprouts"] = "Brotos de Pétala Sangrenta",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:1417} (Horde)"] = "{area:1417} (Horda)",
 }

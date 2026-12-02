@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:718} Wailing Caverns
-	["{area:718} (Horde)"] = "{area:718} (Horda)",
-	-- {area:718} Wailing Caverns
 	["Every Horde quest of the {area:718} in one run, lead-ins included."] = "Todas as missões da Horda de {area:718} numa única passagem, com as preliminares.",
 
 	-- Step 1: Tonga Runetotem
@@ -78,4 +76,7 @@ return {
 	-- Step 35: Mura Runetotem
 	-- {area:228} Sepulcher
 	["In the {area:228}."] = "Em {area:228}.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:718} (Horde)"] = "{area:718} (Horda)",
 }

@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:2100} Maraudon
-	["{area:2100} (Horde)"] = "{area:2100} (Horda)",
-	-- {area:2100} Maraudon
 	["Every Horde quest of {area:2100} in one run, lead-ins included."] = "Todas as missões da Horda de {area:2100} de uma só vez, com as missões iniciais.",
 
 	-- Step 1: Uthel'nay
@@ -128,4 +126,7 @@ return {
 	-- Step 37: Kog'thug the Brave
 	-- {area:16677} Bristleback Retreat
 	["At the {area:16677}."] = "Em {area:16677}.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:2100} (Horde)"] = "{area:2100} (Horda)",
 }

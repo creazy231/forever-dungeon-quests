@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:16985} The Shaper's Terrace
-	["{area:16985} (Alliance)"] = "{area:16985} (Aliança)",
-	-- {area:16985} The Shaper's Terrace
 	["Every Alliance quest of the {area:16985} in one run."] = "Todas as missões da Aliança de {area:16985} de uma só vez.",
 
 	-- Step 1: Curator Thorius
@@ -34,4 +32,7 @@ return {
 	["Before you leave"] = "Antes de sair",
 	-- {npc:261813} Venomridge
 	["Whatever is still short of the ravasaurs, finish it, and use the Cartographer's Kit at the landmarks before you go. Seven more bosses follow {npc:261813} in the client's journal, Nanaya the last; no quest needs them."] = "O que ainda faltar para os ravassauros, termine, e use o Kit de Cartógrafo nos pontos de referência antes de ir embora. Mais sete chefes vêm depois de {npc:261813} no diário de masmorras do jogo, Nanaya por último; nenhuma missão precisa deles.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:16985} (Alliance)"] = "{area:16985} (Aliança)",
 }

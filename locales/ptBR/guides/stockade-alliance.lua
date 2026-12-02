@@ -7,9 +7,9 @@
 -- The comments are rewritten by sync.
 return {
 	-- Guide
-	-- {area:717} The Stockade
-	["{area:717} (Alliance)"] = "{area:717} (Aliança)",
-	-- {area:717} The Stockade
+	-- {area:717} Stockade
+	["Stormwind {area:717}"] = "{area:717} de Ventobravo",
+	-- {area:717} Stockade
 	["Every Alliance quest of the {area:717} in one run, lead-ins included."] = "Todas as missões da Aliança de {area:717} de uma só vez, com as missões iniciais.",
 
 	-- Step 1: Motley Garmason
@@ -21,7 +21,7 @@ return {
 	["The Dark Irons of Dun Modr are level 27 to 31."] = "Os Ferro Negro de Dun Modr são de nível 27 a 31.",
 
 	-- Step 4: Warden Thelwater
-	-- {area:717} The Stockade
+	-- {area:717} Stockade
 	["At the {area:717}'s gate."] = "No portão de {area:717}.",
 
 	-- Step 9: Guard Berton
@@ -32,8 +32,8 @@ return {
 	-- {area:42} Darkshire
 	["In {area:42}."] = "Em {area:42}.",
 
-	-- Step 11: To the The Stockade
-	-- {area:717} The Stockade
+	-- Step 11: To the Stockade
+	-- {area:717} Stockade
 	["To the {area:717}"] = "Rumo a {area:717}",
 	["A dungeon for five players of level 24 to 32."] = "Uma masmorra para cinco jogadores de nível 24 a 32.",
 
@@ -61,4 +61,7 @@ return {
 	-- Step 17: Before you leave
 	["Before you leave"] = "Antes de sair",
 	["Whatever is still short of the uprising and the bandanas, finish it before you go."] = "O que ainda faltar do levante e das bandanas, termine antes de ir embora.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:717} (Alliance)"] = "{area:717} (Aliança)",
 }

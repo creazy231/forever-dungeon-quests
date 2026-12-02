@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:16550} The Drowned City
-	["{area:16550} (Alliance)"] = "{area:16550} (Aliança)",
-	-- {area:16550} The Drowned City
 	["Every Alliance quest of the {area:16550} in one run, lead-ins included."] = "Todas as missões da Aliança de {area:16550} numa única passagem, incluindo as que levam a elas.",
 
 	-- Step 1: Archmage Timear
@@ -96,4 +94,7 @@ return {
 	-- Step 27: Historian Karnik
 	-- {object:32356} Hall of Explorers (no name in this language: may be words)
 	["In the {object:32356}."] = "No {object:32356}.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:16550} (Alliance)"] = "{area:16550} (Aliança)",
 }

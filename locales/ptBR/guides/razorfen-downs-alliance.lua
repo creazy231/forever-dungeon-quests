@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:1316} Razorfen Downs
-	["{area:1316} (Alliance)"] = "{area:1316} (Aliança)",
-	-- {area:1316} Razorfen Downs
 	["Every Alliance quest of {area:1316} in one run."] = "Todas as missões da Aliança de {area:1316} de uma só vez.",
 
 	-- Step 1: Archbishop Benedictus
@@ -39,4 +37,7 @@ return {
 	-- Step 9: Amnennar the Coldbringer
 	-- {npc:7356} Plaguemaw the Rotting · {quest:96773} The Coldbringer's Eye
 	["The last boss, after {npc:7356} and Glutton on my run. {quest:96773} is close by."] = "O último chefe, depois de {npc:7356} e Glutão na minha passagem. {quest:96773} fica perto.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:1316} (Alliance)"] = "{area:1316} (Aliança)",
 }

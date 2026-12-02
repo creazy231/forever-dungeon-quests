@@ -14,11 +14,11 @@ Polestar.
 | Ragefire Chasm | Orgrimmar | Horde | 13 to 18 |
 | The Hall of Thanes | Ironforge, beneath Old Ironforge | Alliance | 13 to 18 |
 | Ruins of Lordaeron | Tirisfal Glades, by the Undercity | Horde | 15 to 22 |
-| The Deadmines | Westfall | Alliance | 17 to 26 |
+| Deadmines | Westfall | Alliance | 17 to 26 |
 | Wailing Caverns | The Barrens | Horde, Alliance | 17 to 24 |
 | Shadowfang Keep | Silverpine Forest | Horde; Alliance Rogues and Warriors | 20 to 30 |
 | Blackfathom Deeps | Ashenvale | Horde, Alliance | 24 to 32 |
-| The Stockade | Stormwind | Alliance | 24 to 32 |
+| Stormwind Stockade | Stormwind | Alliance | 24 to 32 |
 | Excavation Site: Wetlands | The Wetlands | Horde, Alliance | 26 to 33 |
 | City of Dalaran | Alterac Mountains, by Lordamere Lake | Horde, Alliance | 28 to 35 |
 | Gnomeregan | Dun Morogh | Horde, Alliance | 29 to 38 |
@@ -63,7 +63,10 @@ dungeon, from Ragefire Chasm to Scholomance.
 
 In Polestar's guide menu (`/polestar guides`), the guides are under
 **Community guides** > **Forever Dungeon Quests**, in the Dungeons category,
-with one folder per dungeon.
+with one folder per dungeon. Each guide is titled with its dungeon's name as
+Polestar's Dungeons page writes it, so Polestar 0.4.4 and later show the
+dungeon's picture and name at the top of the guide window. A character sees
+only its own faction's guide.
 
 ## Ragefire Chasm
 
@@ -113,11 +116,11 @@ with one folder per dungeon.
 - Polestar has no map of the inside, so the arrow points at the door for
   every goal in there.
 
-## The Deadmines
+## Deadmines
 
 | Guide | Starts at | Takes you to |
 |---|---|---|
-| The Deadmines (Alliance) | Gnoarn, Ironforge | Stormwind, Westfall, Redridge, Stormwind again, the dungeon, Westfall, Stormwind |
+| Deadmines (Alliance) | Gnoarn, Ironforge | Stormwind, Westfall, Redridge, Stormwind again, the dungeon, Westfall, Stormwind |
 
 - The dungeon is for five players of level 17 to 26. Its door is in
   Westfall.
@@ -184,11 +187,11 @@ with one folder per dungeon.
 - Where Argent Guard Thaelrid, the Fathom Stone and the Pitted Iron Chest
   are inside is still open: if you know, tell me.
 
-## The Stockade
+## Stormwind Stockade
 
 | Guide | Starts at | Takes you to |
 |---|---|---|
-| The Stockade (Alliance) | Motley Garmason, Dun Modr | Stormwind, Lakeshire, Darkshire, the dungeon, back again |
+| Stormwind Stockade (Alliance) | Motley Garmason, Dun Modr | Stormwind, Lakeshire, Darkshire, the dungeon, back again |
 
 - The dungeon is for five players of level 24 to 32. Its door is in
   Stormwind. It is a city dungeon of the Alliance, so there is no Horde guide.
@@ -684,7 +687,9 @@ To add a dungeon, add one guide per faction to `guides/`:
 
 - Guide ids `forever-dungeon-quests/<dungeon>-horde` and
   `forever-dungeon-quests/<dungeon>-alliance`.
-- `category Dungeons`, and `folder <the dungeon's name>`.
+- `category Dungeons`, and `title` and `folder` both the dungeon's name as
+  Polestar's Dungeons page writes it (without the faction): Polestar 0.4.4
+  shows that dungeon's picture for a guide with that title.
 - Every fact from the game's data, players' recordings or a run of your own,
   and the header says which.
 

@@ -210,3 +210,7 @@ Updated for Polestar 0.4.4, whose quest data lists more of Forever's quest objec
 ## Changelog for 2.29.4
 
 Maraudon: Powering the Pylons' Mana Sieve step now leads the arrow to the altar in the temple of Shen'dralas wherever the guide is built; in 2.29.3 the site's build had no place for it.
+
+## Changelog for 2.30.0
+
+Every guide is now titled with its dungeon's name as Polestar's Dungeons page writes it (Deadmines and Stormwind Stockade among them), so Polestar 0.4.4 shows the dungeon's picture and name at the top of the guide window. Your character still sees only its own faction's guide, and your progress carries over. The Brazilian Portuguese titles follow.

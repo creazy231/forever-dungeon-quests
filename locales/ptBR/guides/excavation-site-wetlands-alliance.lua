@@ -7,8 +7,6 @@
 -- The comments are rewritten by sync.
 return {
 	-- Guide
-	-- {area:17732} Excavation Site: Wetlands
-	["{area:17732} (Alliance)"] = "{area:17732} (Aliança)",
 	["Every Alliance quest of the Excavation Site in one run, lead-ins included."] = "Todas as missões da Aliança do Sítio de Escavação de uma só vez, com as missões iniciais.",
 
 	-- Step 1: Dorin Songblade
@@ -55,6 +53,9 @@ return {
 	["Whatever is still short of the four hides, finish it before you go."] = "O que ainda faltar para os quatro pelegos, termine antes de ir embora.",
 
 	-- Step 25: High Explorer Magellas
-	-- {object:32356} Hall of Explorers
+	-- {object:32356} Hall of Explorers (no name in this language: may be words)
 	["In the {object:32356}."] = "No {object:32356}.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:17732} (Alliance)"] = "{area:17732} (Aliança)",
 }

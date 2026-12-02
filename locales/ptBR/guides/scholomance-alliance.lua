@@ -7,8 +7,6 @@
 -- The comments are rewritten by sync.
 return {
 	-- Guide
-	-- {area:2057} Scholomance
-	["{area:2057} (Alliance)"] = "{area:2057} (Aliança)",
 	-- {area:2057} Scholomance · {npc:11216} Eva Sarkhoff
 	["Every Alliance quest of {area:2057}, with the short returns to {npc:11216} its chain needs."] = "Todas as missões da Aliança de {area:2057}, com os curtos retornos a {npc:11216} que a cadeia exige.",
 
@@ -86,4 +84,7 @@ return {
 	-- Step 29: The Last Barov
 	-- {area:152} Bulwark · {npc:11022} Alexi Barov
 	["At the {area:152}, in Horde territory: assassinate {npc:11022} and take his head."] = "Em {area:152}, em território da Horda: assassine {npc:11022} e pegue a cabeça dele.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:2057} (Alliance)"] = "{area:2057} (Aliança)",
 }

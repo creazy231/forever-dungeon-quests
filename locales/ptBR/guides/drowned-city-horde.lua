@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:16550} The Drowned City
-	["{area:16550} (Horde)"] = "{area:16550} (Horda)",
-	-- {area:16550} The Drowned City
 	["Every Horde quest of the {area:16550} in one run, lead-ins included."] = "Todas as missões da Horda de {area:16550} numa única passagem, incluindo as que levam a elas.",
 
 	-- Step 1: Mazu'kon
@@ -73,4 +71,7 @@ return {
 	-- Step 19: Master Gadrin
 	-- {area:367} Sen'jin Village · {zone:1411} Durotar
 	["{area:367}, in southern {zone:1411}."] = "{area:367}, no sul de {zone:1411}.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:16550} (Horde)"] = "{area:16550} (Horda)",
 }

@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:2437} Ragefire Chasm
-	["{area:2437} (Horde)"] = "{area:2437} (Horda)",
-	-- {area:2437} Ragefire Chasm
 	["Every Horde quest of {area:2437} in one run, lead-ins included."] = "Todas as missões da Horda de {area:2437} de uma só vez, com as missões iniciais.",
 
 	-- Step 1: Thrall
@@ -56,4 +54,7 @@ return {
 	-- Step 13: Before you leave
 	["Before you leave"] = "Antes de sair",
 	["Whatever is still short of the troggs, the shamans and the books, finish it before you go."] = "O que ainda faltar para os troggs, os xamãs e os livros, termine antes de ir embora.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:2437} (Horde)"] = "{area:2437} (Horda)",
 }

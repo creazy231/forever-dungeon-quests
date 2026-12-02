@@ -7,8 +7,6 @@
 -- The comments are rewritten by sync.
 return {
 	-- Guide
-	-- {area:17732} Excavation Site: Wetlands
-	["{area:17732} (Horde)"] = "{area:17732} (Horda)",
 	["Every Horde quest of the Excavation Site in one run, lead-in included."] = "Todas as missões da Horda do Sítio de Escavação de uma só vez, com a missão inicial.",
 
 	-- Step 1: Borstan
@@ -43,4 +41,7 @@ return {
 	-- Step 10: Bashana Runetotem
 	-- {area:1639} Elder Rise
 	["On the {area:1639}."] = "Em {area:1639}.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:17732} (Horde)"] = "{area:17732} (Horda)",
 }

@@ -16,6 +16,7 @@ return {
 	["Blackrock Depths"] = "Abismo Rocha Negra",
 	["Blackrock Spire"] = "Pico da Rocha Negra",
 	["City of Dalaran"] = "Cidade de Dalaran",
+	["Deadmines"] = "Minas Mortas",
 	["Dire Maul"] = "Gládio Cruel",
 	["Excavation Site: Wetlands"] = "Sítio de Escavação: Pantanal",
 	["Gnomeregan"] = "Gnomeregan",
@@ -28,14 +29,17 @@ return {
 	["Scarlet Monastery"] = "Monastério Escarlate",
 	["Scholomance"] = "Scolomântia",
 	["Shadowfang Keep"] = "Bastilha da Presa Negra",
+	["Stormwind Stockade"] = "Prisão de Ventobravo",
 	["Stratholme"] = "Stratholme",
 	["Sunken Temple"] = "Templo Submerso",
-	["The Deadmines"] = "As Minas Mortas",
 	["The Drowned City"] = "A Cidade Submersa",
 	["The Hall of Thanes"] = "O Salão dos Thanes",
 	["The Shaper's Terrace"] = "O Terraço do Moldador",
-	["The Stockade"] = "A Prisão",
 	["Uldaman"] = "Uldaman",
 	["Wailing Caverns"] = "Caverna Ululante",
 	["Zul'Farrak"] = "Zul'Farrak",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["The Deadmines"] = "As Minas Mortas",
+	-- ["The Stockade"] = "A Prisão",
 }

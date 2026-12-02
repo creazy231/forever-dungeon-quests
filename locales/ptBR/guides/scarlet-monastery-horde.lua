@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:796} Scarlet Monastery
-	["{area:796} (Horde)"] = "{area:796} (Horda)",
-	-- {area:796} Scarlet Monastery
 	["Every Horde quest of {area:796}'s four wings, lead-ins included."] = "Todas as missões da Horda das quatro alas de {area:796} de uma só vez, com as missões iniciais.",
 
 	-- Step 1: Master Apothecary Faranell
@@ -86,4 +84,7 @@ return {
 	-- Step 37: Items of Power
 	-- {item:1529} Jade · {item:7272} Bolt Charged Bramble
 	["One {item:1529} (many mobs drop it now and then) and the {item:7272}."] = "Um {item:1529} (muitos monstros o deixam cair de vez em quando) e {item:7272}.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:796} (Horde)"] = "{area:796} (Horda)",
 }

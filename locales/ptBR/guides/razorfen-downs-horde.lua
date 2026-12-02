@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:1316} Razorfen Downs
-	["{area:1316} (Horde)"] = "{area:1316} (Horda)",
-	-- {area:1316} Razorfen Downs
 	["Every Horde quest of {area:1316} in one run."] = "Todas as missões da Horda de {area:1316} de uma só vez.",
 
 	-- Step 1: Andrew Brownell
@@ -37,6 +35,9 @@ return {
 	["After {npc:7355} on my run. Talk to him, then protect him while he performs the ritual to shut down the idol; his brazier takes the quest back."] = "Depois de {npc:7355} na minha passagem. Fale com ele e depois proteja-o enquanto ele faz o ritual para desativar o ídolo; o braseiro dele recebe a missão de volta.",
 
 	-- Step 11: Amnennar the Coldbringer
-	-- {npc:7356} Plaguemaw the Rotting · {object:660624} Coldbringer's Eye
+	-- {npc:7356} Plaguemaw the Rotting · {object:660624} Coldbringer's Eye (no name in this language: may be words)
 	["The last boss, after {npc:7356} and Glutton on my run. He drops his skull, and the {object:660624} is close by."] = "O último chefe, depois de {npc:7356} e Glutão na minha passagem. Ele deixa cair o crânio, e {object:660624} fica perto.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:1316} (Horde)"] = "{area:1316} (Horda)",
 }

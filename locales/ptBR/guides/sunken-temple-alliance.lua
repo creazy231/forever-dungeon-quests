@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:1417} Sunken Temple
-	["{area:1417} (Alliance)"] = "{area:1417} (Aliança)",
-	-- {area:1417} Sunken Temple
 	["Every Alliance quest of the {area:1417} in one run, class quests and lead-ins included."] = "Todas as missões da Aliança de {area:1417} numa única passagem, com as missões de classe e as preliminares.",
 
 	-- Step 1: Brohann Caskbelly
@@ -106,4 +104,7 @@ return {
 	-- Step 79: Before you leave
 	["Before you leave"] = "Antes de partir",
 	["Whatever is still short of the haze, finish it before you go."] = "O que ainda faltar da névoa, termine antes de ir embora.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:1417} (Alliance)"] = "{area:1417} (Aliança)",
 }

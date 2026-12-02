@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:1216} Blackmaw Hold
-	["{area:1216} (Horde)"] = "{area:1216} (Horda)",
-	-- {area:1216} Blackmaw Hold
 	["Every Horde quest of {area:1216} in one run, lead-in included."] = "Todas as missões da Horda de {area:1216} numa só passagem, com a de introdução.",
 
 	-- Step 2: Jediga
@@ -67,4 +65,7 @@ return {
 	-- {quest:96246} Blackmaw Pouches
 	["More {quest:96246}"] = "Mais {quest:96246}",
 	["The Blackmaw and the Legashi of Azshara drop pouches too."] = "Os Bocanera e os Legashi de Azshara também deixam cair bolsas.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:1216} (Horde)"] = "{area:1216} (Horda)",
 }

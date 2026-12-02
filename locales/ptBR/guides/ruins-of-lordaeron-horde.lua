@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:153} Ruins of Lordaeron
-	["{area:153} (Horde)"] = "{area:153} (Horda)",
-	-- {area:153} Ruins of Lordaeron
 	["Every Horde quest of the {area:153} in one run, lead-ins included."] = "Todas as missões da Horda de {area:153} de uma só vez, com as missões iniciais.",
 
 	-- Step 1: Deathguard Linnea
@@ -91,4 +89,7 @@ return {
 	["Othmar's body"] = "O corpo de Othmar",
 	-- {item:281327} Hissing Serum
 	["Inject the {item:281327} into the system above Othmar's body."] = "Injete {item:281327} no sistema acima do corpo de Othmar.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:153} (Horde)"] = "{area:153} (Horda)",
 }

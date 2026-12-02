@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:2797} Blackfathom Deeps
-	["{area:2797} (Alliance)"] = "{area:2797} (Aliança)",
-	-- {area:2797} Blackfathom Deeps
 	["Every Alliance quest of {area:2797} in one run, lead-in included."] = "Todas as missões da Aliança de {area:2797} numa só passagem, com a de introdução.",
 
 	-- Step 1: Argos Nightwhisper
@@ -47,4 +45,7 @@ return {
 	-- Step 11: Before you leave
 	["Before you leave"] = "Antes de sair",
 	["Whatever is still short of the brain stems and the pendants, finish it before you go."] = "O que ainda faltar dos troncos cerebrais e dos pingentes, termine antes de ir embora.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:2797} (Alliance)"] = "{area:2797} (Aliança)",
 }

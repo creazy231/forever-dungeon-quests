@@ -7,9 +7,7 @@
 -- The comments are rewritten by sync.
 return {
 	-- Guide
-	-- {area:1581} The Deadmines
-	["{area:1581} (Alliance)"] = "{area:1581} (Aliança)",
-	-- {area:1581} The Deadmines · {npc:253092} Alba Fairmoon
+	-- {area:1581} Deadmines · {npc:253092} Alba Fairmoon
 	["Every Alliance quest of the {area:1581} in one run, with the Defias Brotherhood and {npc:253092}'s chains."] = "Todas as missões da Aliança de {area:1581} numa só passagem, com as cadeias da Irmandade Défias e de {npc:253092}.",
 
 	-- Step 1: Gnoarn
@@ -34,8 +32,8 @@ return {
 	-- Step 22: The Defias Traitor
 	["Escort him to where VanCleef hides."] = "Escolte-o até o esconderijo de VanCleef.",
 
-	-- Step 26: To the The Deadmines
-	-- {area:1581} The Deadmines
+	-- Step 26: To the Deadmines
+	-- {area:1581} Deadmines
 	["To the {area:1581}"] = "Para {area:1581}",
 	["A dungeon for five players of level 17 to 26."] = "Uma masmorra para cinco jogadores de nível 17 a 26.",
 
@@ -69,6 +67,9 @@ return {
 	["At the mines' exit."] = "Na saída das minas.",
 
 	-- Step 34: The Detonator
-	-- {object:581792} Detonator
+	-- {object:581792} Detonator (no name in this language: may be words)
 	["The {object:581792}"] = "{object:581792}",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:1581} (Alliance)"] = "{area:1581} (Aliança)",
 }

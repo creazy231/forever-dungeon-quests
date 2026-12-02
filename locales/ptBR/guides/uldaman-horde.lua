@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:1517} Uldaman
-	["{area:1517} (Horde)"] = "{area:1517} (Horda)",
-	-- {area:1517} Uldaman
 	["Every Horde quest of {area:1517}, with the second run the necklace chain needs."] = "Todas as missões da Horda de {area:1517}, com a segunda passagem que a cadeia do colar exige.",
 
 	-- Step 1: Dran Droffers
@@ -85,4 +83,7 @@ return {
 	-- Step 39: Mana Surges
 	-- {quest:1957} Mana Surges
 	["Kill twelve {quest:1957} in the time allowed."] = "Mate doze {quest:1957} no tempo permitido.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:1517} (Horde)"] = "{area:1517} (Horda)",
 }

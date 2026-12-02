@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:16620} Alcaz Prison
-	["{area:16620} (Alliance)"] = "{area:16620} (Aliança)",
-	-- {area:16620} Alcaz Prison
 	["Every Alliance quest of {area:16620} in one run, lead-ins included."] = "Todas as missões da Aliança de {area:16620} numa só passagem, com as de introdução.",
 
 	-- Step 1: Archmage Lan'dalock
@@ -66,4 +64,5 @@ return {
 
 	-- No longer in the guide (its English changed or it went away): reuse or delete.
 	-- ["Blazeroar"] = "Blazeroar",
+	-- ["{area:16620} (Alliance)"] = "{area:16620} (Aliança)",
 }

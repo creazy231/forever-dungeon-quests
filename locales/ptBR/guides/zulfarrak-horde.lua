@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:978} Zul'Farrak
-	["{area:978} (Horde)"] = "{area:978} (Horda)",
-	-- {area:978} Zul'Farrak
 	["Every Horde quest of {area:978} in one run, lead-ins included."] = "Todas as missões da Horda de {area:978} numa única passagem, com as preliminares.",
 
 	-- Step 1: Anastasia Hartwell
@@ -108,4 +106,7 @@ return {
 	-- Step 44: Summoning Shadra
 	-- {npc:2707} Shadra · {area:353} Shadra'Alor
 	["Summon and defeat {npc:2707}, the Venom Queen, at the altar of {area:353}: an elite of level 55, so bring a group."] = "Invoque e derrote {npc:2707}, a Rainha Peçonhenta, no altar de {area:353}: um elite de nível 55, então leve um grupo.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:978} (Horde)"] = "{area:978} (Horda)",
 }

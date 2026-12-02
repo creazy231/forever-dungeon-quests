@@ -7,8 +7,6 @@
 -- The comments are rewritten by sync.
 return {
 	-- Guide
-	-- {area:1584} Blackrock Depths
-	["{area:1584} (Horde)"] = "{area:1584} (Horda)",
 	-- {area:1584} Blackrock Depths · {npc:4949} Thrall
 	["Every Horde quest of {area:1584}, with the second run {npc:4949}'s chain needs."] = "Todas as missões da Horda de {area:1584}, com a segunda passagem de que a cadeia de {npc:4949} precisa.",
 
@@ -119,4 +117,7 @@ return {
 	-- Step 56: Precarious Predicament
 	-- {npc:9520} Grark Lorkrub · {item:11286} Thorium Shackles · {area:254} Blackrock Mountain · {zone:1427} Searing Gorge · {npc:9080} Lexlort
 	["Bind {npc:9520} with the {item:11286} and lead him through {area:254} to the {zone:1427}, where {npc:9080}'s men wait."] = "Prenda {npc:9520} com {item:11286} e leve-o por {area:254} até {zone:1427}, onde os homens de {npc:9080} esperam.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:1584} (Horde)"] = "{area:1584} (Horda)",
 }

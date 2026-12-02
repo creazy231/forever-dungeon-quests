@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:2577} Dire Maul
-	["{area:2577} (Horde)"] = "{area:2577} (Horda)",
-	-- {area:2577} Dire Maul
 	["Every Horde quest of {area:2577}'s three wings in one run, lead-ins included."] = "Todas as missões da Horda das três alas de {area:2577} numa só passagem, com as de introdução.",
 
 	-- Step 1: Pix Xizzix
@@ -85,4 +83,7 @@ return {
 	-- Step 56: Pix Xizzix
 	-- {area:35} Booty Bay
 	["In {area:35}."] = "Em {area:35}.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:2577} (Horde)"] = "{area:2577} (Horda)",
 }

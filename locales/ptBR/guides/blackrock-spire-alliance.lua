@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:1583} Blackrock Spire
-	["{area:1583} (Alliance)"] = "{area:1583} (Aliança)",
-	-- {area:1583} Blackrock Spire
 	["Every Alliance quest of {area:1583}, the Lower Spire first and the Upper Spire on the second run."] = "Todas as missões da Aliança de {area:1583}: primeiro o Pico Inferior e, na segunda passagem, o Pico Superior.",
 
 	-- Step 1: Tinkee Steamboil
@@ -102,4 +100,5 @@ return {
 	-- ["Stormers and Rumblers"] = "Tempestuosos e Estrondosos",
 	-- ["The first encounter of the Upper Spire in the client's journal."] = "O primeiro encontro do Pico Superior no diário de masmorras do jogo.",
 	-- ["Use the {item:17310} on the poisoned elementals."] = "Use {item:17310} nos elementais envenenados.",
+	-- ["{area:1583} (Alliance)"] = "{area:1583} (Aliança)",
 }

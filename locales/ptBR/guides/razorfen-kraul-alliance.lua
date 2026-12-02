@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:1717} Razorfen Kraul
-	["{area:1717} (Alliance)"] = "{area:1717} (Aliança)",
-	-- {area:1717} Razorfen Kraul
 	["Every Alliance quest of {area:1717} in one run, lead-ins included."] = "Todas as missões da Aliança de {area:1717} de uma só vez, com as missões iniciais.",
 
 	-- Step 1: Kelv Sternhammer
@@ -88,4 +86,7 @@ return {
 	-- plural, as words: Twisted Air Totems = {item:274047} Twisted Air Totem
 	["Twisted Air Totems"] = "Totens do Ar Deturpados",
 	["The Maraudine centaurs carry them."] = "Os centauros Maraudine as carregam.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:1717} (Alliance)"] = "{area:1717} (Aliança)",
 }

@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:16985} The Shaper's Terrace
-	["{area:16985} (Horde)"] = "{area:16985} (Horda)",
-	-- {area:16985} The Shaper's Terrace
 	["Every Horde quest of the {area:16985} in one run."] = "Todas as missões da Horda de {area:16985} de uma só vez.",
 
 	-- Step 1: Master Apothecary Faranell
@@ -32,4 +30,7 @@ return {
 	-- Step 6: Before you leave
 	["Before you leave"] = "Antes de sair",
 	["Whatever is still short of the crystals, the fragment and the slime essence, finish it before you go."] = "O que ainda faltar para os cristais, o fragmento e a essência de limo, termine antes de ir embora.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:16985} (Horde)"] = "{area:16985} (Horda)",
 }

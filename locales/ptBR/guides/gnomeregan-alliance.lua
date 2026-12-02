@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:133} Gnomeregan
-	["{area:133} (Alliance)"] = "{area:133} (Aliança)",
-	-- {area:133} Gnomeregan
 	["Every Alliance quest of {area:133} in one run, lead-ins included."] = "Todas as missões da Aliança de {area:133} de uma só vez, com as missões iniciais.",
 
 	-- Step 1: Mathiel
@@ -76,4 +74,7 @@ return {
 	-- Step 36: Scooty
 	-- {area:35} Booty Bay
 	["In {area:35}."] = "Em {area:35}.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:133} (Alliance)"] = "{area:133} (Aliança)",
 }

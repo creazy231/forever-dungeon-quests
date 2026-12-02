@@ -7,7 +7,8 @@
 -- The comments are rewritten by sync.
 return {
 	-- Guide
-	["City of Dalaran (Alliance)"] = "Cidade de Dalaran (Aliança)",
+	-- was: ["City of Dalaran (Alliance)"] = "Cidade de Dalaran (Aliança)"
+	["City of Dalaran"] = "Cidade de Dalaran",
 	["Every Alliance quest of the City of Dalaran in one run, lead-in included."] = "Todas as missões da Aliança da Cidade de Dalaran numa só passagem, com as de introdução.",
 
 	-- Step 1: Shylamiir
@@ -26,7 +27,7 @@ return {
 	-- Step 6: Starving Arcane and the blossom
 	-- {quest:92457} Starving Arcane
 	["{quest:92457} and the blossom"] = "{quest:92457} e a flor",
-	-- {object:553757} Fel Plant
+	-- {object:553757} Fel Plant (no name in this language: may be words)
 	["A {object:553757} gives the blossom."] = "{object:553757} dá a flor.",
 
 	-- Step 7: Mana Elemental
@@ -45,4 +46,7 @@ return {
 	-- Step 11: Archmage Celindra
 	-- {area:279} Dalaran
 	["In {area:279}."] = "Em {area:279}.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["City of Dalaran (Alliance)"] = "Cidade de Dalaran (Aliança)",
 }

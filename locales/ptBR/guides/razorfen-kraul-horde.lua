@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:1717} Razorfen Kraul
-	["{area:1717} (Horde)"] = "{area:1717} (Horda)",
-	-- {area:1717} Razorfen Kraul
 	["Every Horde quest of {area:1717} in one run, lead-ins included."] = "Todas as missões da Horda de {area:1717} de uma só vez, com as missões iniciais.",
 
 	-- Step 1: Torm Ragetotem
@@ -69,4 +67,7 @@ return {
 	-- Step 20: Mebok Mizzyrix
 	-- {area:392} Ratchet
 	["In {area:392}."] = "Em {area:392}.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:1717} (Horde)"] = "{area:1717} (Horda)",
 }

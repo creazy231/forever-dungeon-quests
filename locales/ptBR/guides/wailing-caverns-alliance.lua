@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:718} Wailing Caverns
-	["{area:718} (Alliance)"] = "{area:718} (Aliança)",
-	-- {area:718} Wailing Caverns
 	["Every Alliance quest of the {area:718} in one run, lead-in included."] = "Todas as missões da Aliança de {area:718} numa única passagem, com a preliminar.",
 
 	-- Step 1: Mebok Mizzyrix
@@ -49,4 +47,7 @@ return {
 
 	-- Step 17: Falla Sagewind
 	["Back on the hill above the caverns."] = "De volta à colina acima das cavernas.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:718} (Alliance)"] = "{area:718} (Aliança)",
 }

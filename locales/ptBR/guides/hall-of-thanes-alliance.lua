@@ -8,8 +8,6 @@
 return {
 	-- Guide
 	-- {area:16919} The Hall of Thanes
-	["{area:16919} (Alliance)"] = "{area:16919} (Aliança)",
-	-- {area:16919} The Hall of Thanes
 	["Every Alliance quest of the {area:16919} in one run, lead-in included."] = "Todas as missões da Aliança de {area:16919} de uma só vez, com a missão inicial.",
 
 	-- Step 1: The Dark Iron Map
@@ -42,4 +40,7 @@ return {
 	["Before you leave"] = "Antes de sair",
 	-- {quest:96394} The Restless Dead
 	["Whatever is still short for {quest:96394} and the heirlooms, finish it before you go."] = "O que ainda faltar para {quest:96394} e as heranças, termine antes de ir embora.",
+
+	-- No longer in the guide (its English changed or it went away): reuse or delete.
+	-- ["{area:16919} (Alliance)"] = "{area:16919} (Aliança)",
 }
