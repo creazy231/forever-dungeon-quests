@@ -31,7 +31,9 @@ why Every Alliance quest of Stratholme, with the second run Betina's and the Duk
 #   Souls.
 # - Menethil's Gift (5463 and 5464) is in the Scholomance guide, where its
 #   chain starts and ends.
-# - Paladins: Orthas' 84330 A Wee Bit O' Necromancy.
+# - Paladins: Orthas' 84318 Oi! -> 84319 Oh No Ye Don't! -> 84330 A Wee Bit
+#   O' Necromancy (QuestieDB 1.1.11 makes each one the next one's
+#   prerequisite).
 #
 # Left out: 5122 The Medallion of Faith (repeatable in the data) and 5125
 # Aurius' Reckoning after it; the repeatable 5063, 5067, 5068 and 8829; 5305,
@@ -115,6 +117,27 @@ step Artist Renfray
 step Orthas
   only Paladin
   zone Eastern Plaguelands
+  tip In Corin's Crossing.
+  accept 84318
+
+step Orthas's Hammer
+  only Paladin
+  tip It lies beside Orthas.
+  collect 227686 quest 84318.1
+
+step Orthas
+  only Paladin
+  turnin 84318
+  accept 84319
+
+step Partially-Digested Plate Armor
+  only Paladin
+  tip The Stitched Horrors and the Abominations drop it.
+  collect 227689 quest 84319.1
+
+step Orthas
+  only Paladin
+  turnin 84319
   accept 84330
 
 step Betina Bigglezink

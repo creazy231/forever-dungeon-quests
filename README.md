@@ -589,8 +589,9 @@ are only here, and this addon is where they get their updates.
 - Both sides: Tirion Fordring's chain from Demon Dogs to Of Love and Family
   and Find Myranda, The Flesh Does Not Lie, The Great Ezra Grimm, Houses of
   the Holy, The Archivist to Lord Maxwell Tyrosus, and The Restless Souls
-  (Menethil's Gift is in the Scholomance guide). Alliance Paladins: A Wee Bit
-  O' Necromancy. Horde: Nathanos Blightcaller's chain to Ramstein.
+  (Menethil's Gift is in the Scholomance guide). Alliance Paladins: Orthas'
+  Oi! and Oh No Ye Don't!, then A Wee Bit O' Necromancy, which needs them
+  (since 2.30.1). Horde: Nathanos Blightcaller's chain to Ramstein.
 - Left out: The Medallion of Faith (repeatable) and Aurius' Reckoning after
   it, the other repeatables, the Blacksmithing quests, the paladin epic
   mount chain, the chromatic breastplate (Blackrock Spire), the Librams, the

@@ -214,3 +214,7 @@ Maraudon: Powering the Pylons' Mana Sieve step now leads the arrow to the altar 
 ## Changelog for 2.30.0
 
 Every guide is now titled with its dungeon's name as Polestar's Dungeons page writes it (Deadmines and Stormwind Stockade among them), so Polestar 0.4.4 shows the dungeon's picture and name at the top of the guide window. Your character still sees only its own faction's guide, and your progress carries over. The Brazilian Portuguese titles follow.
+
+## Changelog for 2.30.1
+
+Stratholme (Alliance): Paladins now get Orthas' Oi! and Oh No Ye Don't! before A Wee Bit O' Necromancy. The game's quest data now shows that each of the three needs the one before it, so a paladin who had skipped the first two was never offered the dungeon quest. Orthas' hammer lies beside him in Corin's Crossing; the Stitched Horrors and the Abominations drop his armor. In Brazilian Portuguese too.
