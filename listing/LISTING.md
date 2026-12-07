@@ -47,7 +47,7 @@ A community addon for Polestar with quest guides for WoW Forever's dungeons. For
 - **Dire Maul** (Feralas, levels 56 to 60): Horde and Alliance, all three wings. Lethtendris's Web, Elven Legends, Pusillin, Shards of the Felvine, The Madness Within and the Shen'dralar treasure, Knot's quests and the Ogre Suit, the Taste Test, Unfinished Gordok Business, In Demand, Arcane Refreshment, the class books, and every hand-in.
 
 - **Blackrock Spire** (Blackrock Mountain, levels 57 to 60): Horde and Alliance, the Lower Spire first, then both Spires with up to ten players. The Seal of Ascension quests, Kibler's and Ragged John's quests, Urok Doomhowl, Egg Freezing, Maxwell's and Drakkisath's quests for the Alliance, Blood and Thunder and Warlord's Command to For The Horde! for the Horde, and every hand-in.
-- **Stratholme** (Eastern Plaguelands, levels 58 to 60): Horde and Alliance, both sides and a second run. Tirion Fordring's chain to Of Love and Family, Betina's and the Duke's chains, Ezra Grimm, Houses of the Holy, The Restless Souls, Nathanos' chain to Ramstein for the Horde, and every hand-in.
+- **Stratholme** (Eastern Plaguelands, levels 58 to 60): Horde and Alliance, both sides and a second run. Tirion Fordring's chain to Of Love and Family, Betina's and the Duke's chains, Ezra Grimm, Houses of the Holy, The Restless Souls, Orthas' Oi! and Oh No Ye Don't! to A Wee Bit O' Necromancy for Alliance Paladins, Nathanos' chain to Ramstein for the Horde, and every hand-in.
 - **Scholomance** (Caer Darrow, levels 58 to 60): Horde and Alliance. Eva Sarkhoff's chain from Krastinov to Kirtonos, Marduke's chain through Stratholme's Menethil's Gift to Ras Frostwhisper, the Barov Family Fortune and The Last Barov, Plagued Hatchlings, and every hand-in.
 - **The Shaper's Terrace** (Un'Goro Crater, level 60): Horde and Alliance. Faranell's, Fuely's and Mayena's crystals and slimes for the Horde; Curator Thorius' ravasaurs and explorer's map for the Alliance; one run and every hand-in.
 
@@ -218,3 +218,7 @@ Every guide is now titled with its dungeon's name as Polestar's Dungeons page wr
 ## Changelog for 2.30.1
 
 Stratholme (Alliance): Paladins now get Orthas' Oi! and Oh No Ye Don't! before A Wee Bit O' Necromancy. The game's quest data now shows that each of the three needs the one before it, so a paladin who had skipped the first two was never offered the dungeon quest. Orthas' hammer lies beside him in Corin's Crossing; the Stitched Horrors and the Abominations drop his armor. In Brazilian Portuguese too.
+
+## Changelog for 2.30.2
+
+Stratholme (Alliance): the paladin steps at Orthas now carry their own map points, and Oh No Ye Don't! carries its name and count. They show right, and the arrow leads to his hammer, even with quest data that doesn't know that quest yet.

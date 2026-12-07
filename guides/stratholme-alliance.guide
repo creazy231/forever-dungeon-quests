@@ -33,7 +33,10 @@ why Every Alliance quest of Stratholme, with the second run Betina's and the Duk
 #   chain starts and ends.
 # - Paladins: Orthas' 84318 Oi! -> 84319 Oh No Ye Don't! -> 84330 A Wee Bit
 #   O' Necromancy (QuestieDB 1.1.11 makes each one the next one's
-#   prerequisite).
+#   prerequisite). polestar.guide builds with older data that lacks 84319
+#   and a spawn for the hammer (227686), so those lines give the title, the
+#   count (the quest asks for his one armor) and live coordinates: Orthas
+#   53.44,58.53, his hammer 53.48,58.59.
 #
 # Left out: 5122 The Medallion of Faith (repeatable in the data) and 5125
 # Aurius' Reckoning after it; the repeatable 5063, 5067, 5068 and 8829; 5305,
@@ -118,26 +121,26 @@ step Orthas
   only Paladin
   zone Eastern Plaguelands
   tip In Corin's Crossing.
-  accept 84318
+  accept 84318 @53.44,58.53
 
 step Orthas's Hammer
   only Paladin
   tip It lies beside Orthas.
-  collect 227686 quest 84318.1
+  collect 227686 quest 84318.1 @53.48,58.59
 
 step Orthas
   only Paladin
-  turnin 84318
-  accept 84319
+  turnin 84318 @53.44,58.53
+  accept 84319 "Oh No Ye Don't!" @53.44,58.53
 
 step Partially-Digested Plate Armor
   only Paladin
   tip The Stitched Horrors and the Abominations drop it.
-  collect 227689 quest 84319.1
+  collect 227689 x1 quest 84319.1
 
 step Orthas
   only Paladin
-  turnin 84319
+  turnin 84319 "Oh No Ye Don't!" npc 228619 @53.44,58.53
   accept 84330
 
 step Betina Bigglezink
