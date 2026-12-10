@@ -39,7 +39,7 @@ A community addon for Polestar with quest guides for WoW Forever's dungeons. For
 - **Uldaman** (Badlands, levels 41 to 51): Horde and Alliance. The Tablets of Will, Agmond's Fate, the Lost Dwarves and Talvash's necklace for the Alliance; Jarkal's necklace chain with a second run for the Horde; reagent runs, Power Stones, Solution to Doom, the Platinum Discs, and every hand-in.
 - **Zul'Farrak** (Tanaris, levels 44 to 54): Horde and Alliance. Talonaxe's chain to Nekrum's Medallion for the Alliance; the Venom Bottles to The Spider God and Summoning Shadra for the Horde; Tiara of the Deep, Scarab Shells, Troll Temper, the Divino-matic Rod, the Mosh'aru tablets and the Ancient Egg, Gahz'rilla (with the mallet), Zum'rah's head, the OOX-17/TN beacon, A Lesson in Literacy for Mages, and every hand-in.
 - **Maraudon** (Desolace, levels 46 to 55): Horde and Alliance. The Shen'dralas chain to Rot and Regret, the Pariah's Amulet of Union with the five Khans, Legends of Maraudon and the Scepter of Celebras, Twisted Evils, Vyletongue Corruption, Shadowshard Fragments, Corruption of Earth and Seed, Seed of Life, An'she's Radiance for the Horde, and every hand-in.
-- **Alcaz Prison** (Alcaz Island, Dustwallow Marsh, levels 48 to 55): Horde and Alliance. Sergeant Ulka's and Sully McCleary's chains, the story inside (Commander Folkar, the King's fate), Mason Connery's key and trunk, Zarla's Journal, one run (Wrex to Blazeroar) and every hand-in.
+- **Alcaz Prison** (Alcaz Island, Dustwallow Marsh, levels 48 to 55): Horde and Alliance. Eitrigg's lead-in, Sergeant Ulka's and Sully McCleary's chains, the story inside (Commander Folkar, the King's fate), Mason Connery's key and trunk, Zarla's Journal, one run (Wrex to Blazeroar) and every hand-in.
 
 - **Sunken Temple** (Swamp of Sorrows, levels 50 to 60): Horde and Alliance. Brohann's chain through Rhapsody Shindigger for the Alliance, Fel'zerul's to the Fetishes of Hakkar for the Horde; Marvon's Stone Circle quests, Jammal'an the Prophet, Muigin's or Larion's haze, The Essence of Eranikus, The God Hakkar after Zul'Farrak, every class's Sunken Temple chain from its trainer, and every hand-in.
 - **Blackrock Depths** (Blackrock Mountain, levels 52 to 60): Horde and Alliance, with the second run the princess's rescue needs. Magni's chain and Windsor's Jail Break! for the Alliance; Thrall's chain, the KILL ON SIGHT posters and Kargath's quests for the Horde; The Heart of the Mountain, A Taste of Flame, Dark Iron Legacy, Ribbly, The Love Potion, and every hand-in.
@@ -222,3 +222,7 @@ Stratholme (Alliance): Paladins now get Orthas' Oi! and Oh No Ye Don't! before A
 ## Changelog for 2.30.2
 
 Stratholme (Alliance): the paladin steps at Orthas now carry their own map points, and Oh No Ye Don't! carries its name and count. They show right, and the arrow leads to his hammer, even with quest data that doesn't know that quest yet.
+
+## Changelog for 2.30.3
+
+Alcaz Prison (Horde): started in Orgrimmar, the guide first takes Eitrigg's The Missing Kor'kron, the lead-in to Nazeer Bloodpike in Brackenwall Village, and it now says that the Dead Orc beside Sergeant Ulka gives Thrall Needs to Know too. The Shaper's Terrace (Alliance): Mapping the Way Forward gets a step of its own inside, listing its five landmarks, so the guide no longer goes from its accept straight to the hand-in.

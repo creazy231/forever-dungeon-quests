@@ -16,7 +16,12 @@ why Every Horde quest of Alcaz Prison in one run, lead-ins included.
 # hand-ins on the island, in Westfall and in Orgrimmar. Steps already done are
 # passed over, so the guide picks up wherever the chain stands.
 #
-# The chain: Nazeer Bloodpike's 95284 The Elite of the Elite (to Sergeant
+# The chain: Eitrigg's 95283 The Missing Kor'kron in Orgrimmar, an optional
+# lead-in to Nazeer Bloodpike in Brackenwall Village, Dustwallow Marsh
+# (95284 needs nothing before it, so the guide offers it only while you
+# start in Orgrimmar, sparing everyone else the detour; the data has Nazeer
+# in the Barrens too, but the quest sends you to Brackenwall, so its hand-in
+# goes there) -> Nazeer Bloodpike's 95284 The Elite of the Elite (to Sergeant
 # Ulka) -> 95285 Right Place, Wrong Time -> 95309 No Orc Left Behind (to
 # Commander Folkar inside), 96332 A Little Payback (Strashaz naga and
 # Tidemistress Ca'zass's head) and 96334 Blood Red Bandanas (for Eitrigg).
@@ -41,10 +46,14 @@ why Every Horde quest of Alcaz Prison in one run, lead-ins included.
 # - Quests, NPCs, items, objects and rewards: Polestar's reference data
 #   (data/forever, built from QuestieDB Forever 1.1.4) and Polestar 0.4.1.1's
 #   Codex page for the dungeon. The Shackle Key is a quest item there: it
-#   drops only while Mason's quest is in the log.
+#   drops only while Mason's quest is in the log. The Missing Kor'kron's
+#   objective in the data: "Speak with Nazeer Bloodspike in Brackenwall
+#   Village."
 # - Players' recordings, as Polestar holds them (data/codex/journal-quests.json):
 #   Folkar's three quests taken and handed in inside, Thrall Needs to Know
-#   taken inside, Mason's two quests taken inside and the trunk in Westfall,
+#   taken inside (QuestieDB Forever 1.1.12 also names a Dead Orc beside
+#   Sergeant Ulka as its giver), Mason's two quests taken inside and the
+#   trunk in Westfall,
 #   the bandanas from the human guards inside.
 # - The door, and the elite Strashaz naga of level 59 to 61 around it:
 #   players' recordings (data/codex/entrances.json) and the data's spawns.
@@ -54,6 +63,18 @@ why Every Horde quest of Alcaz Prison in one run, lead-ins included.
 # INGAME: where inside do Commander Folkar and Mason Connery stand? Where does
 #   the Document Box for State Secrets come from? The data has no source for
 #   it, so its step only applies while the box is in your bags.
+
+step Eitrigg
+  when zone "Orgrimmar"
+  zone Orgrimmar
+  tip Optional: The Missing Kor'kron sends you on to Nazeer Bloodpike.
+  accept 95283
+
+step Nazeer Bloodpike
+  when onquest 95283
+  zone Dustwallow Marsh
+  tip In Brackenwall Village, where the quest sends you.
+  turnin 95283
 
 step Nazeer Bloodpike
   tip In the Barrens; he also stands in Dustwallow Marsh.
@@ -110,6 +131,7 @@ step Blazeroar
   accept 96369 @75.4,13.9
 
 step Commander Folkar
+  tip Missed Thrall Needs to Know? The Dead Orc beside Sergeant Ulka on Alcaz Island gives it too.
   turnin 96369 @75.4,13.9
   accept 95483 @75.4,13.9
 

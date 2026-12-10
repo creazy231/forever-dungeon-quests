@@ -441,12 +441,17 @@ are only here, and this addon is where they get their updates.
 
 | Guide | Starts at | Takes you to |
 |---|---|---|
-| Alcaz Prison (Horde) | Nazeer Bloodpike, the Barrens | Alcaz Island, the dungeon, Westfall, Orgrimmar |
+| Alcaz Prison (Horde) | Nazeer Bloodpike, the Barrens (Eitrigg first, if you start in Orgrimmar) | Alcaz Island, the dungeon, Westfall, Orgrimmar |
 | Alcaz Prison (Alliance) | Archmage Lan'dalock, Dalaran | Stormwind, Theramore, the dungeon, Westfall, Stormwind, Dalaran |
 
 - The dungeon is for five players of level 48 to 55. Its door is on Alcaz
   Island, off north-eastern Dustwallow Marsh, among elite naga of level 59
   to 61.
+- Horde: started in Orgrimmar, the guide first takes Eitrigg's The Missing
+  Kor'kron, a lead-in to Nazeer Bloodpike in Brackenwall Village (Dustwallow
+  Marsh), where the quest sends you; anywhere else it goes straight to
+  Nazeer. Thrall Needs to Know also comes from the Dead Orc beside Sergeant
+  Ulka, if you leave the prison without it.
 - Inside, the prisoner Mason Connery gives a quest for The Questioner's key:
   take it before The Questioner dies, as the key only drops while it is in
   your log. Its follow-up leads to Connery's Trunk in Westfall.
@@ -628,6 +633,8 @@ are only here, and this addon is where they get their updates.
 - The dungeon is for five players of level 60, in Un'Goro Crater. No source
   I may use names its door yet, so the arrow has no point for it or for the
   goals inside: if you know where it is, tell me.
+- Alliance: Mapping the Way Forward has its own step inside, listing the
+  five landmarks the quest log names.
 - Left out: Digestible Research, whose giver the game's data doesn't name.
 
 ## Next to Polestar's Dungeons window

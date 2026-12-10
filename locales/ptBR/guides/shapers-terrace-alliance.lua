@@ -28,7 +28,12 @@ return {
 	-- plural, as words: Ravasaur Hunters = {npc:6507} Ravasaur Hunter
 	["The fourth boss in the client's journal, after the Titanosaur, the Ravasaur Hunters and Thunderhoof. Digestible Research has no giver in the game's data: if you have it, the ravasaurs here drop its fifteen journal pages, for {npc:8256}."] = "O quarto chefe no diário de masmorras do jogo, depois do Titanossauro, dos Ravassauros Caçadores e de Thunderhoof. Digestible Research não tem NPC que a dê nos dados do jogo: se você a tiver, os ravassauros daqui deixam cair as quinze páginas de diário dela, para {npc:8256}.",
 
-	-- Step 5: Before you leave
+	-- Step 5: The landmarks
+	["The landmarks"] = "Os marcos",
+	-- {quest:95925} Mapping the Way Forward · {area:16986} Pillar of Assimilation
+	["{quest:95925}: find the landmarks inside and fill out the explorer's map at each. The quest log names all five: the {area:16986}, the Drained Crystal, The Doors, the Regrowth Vestibule and the Destroyed Watcher."] = "{quest:95925}: encontre os marcos lá dentro e preencha o mapa do explorador em cada um. O registro de missões lista os cinco, entre eles {area:16986}.",
+
+	-- Step 6: Before you leave
 	["Before you leave"] = "Antes de sair",
 	-- {npc:261813} Venomridge
 	["Whatever is still short of the ravasaurs, finish it, and use the Cartographer's Kit at the landmarks before you go. Seven more bosses follow {npc:261813} in the client's journal, Nanaya the last; no quest needs them."] = "O que ainda faltar para os ravassauros, termine, e use o Kit de Cartógrafo nos pontos de referência antes de ir embora. Mais sete chefes vêm depois de {npc:261813} no diário de masmorras do jogo, Nanaya por último; nenhuma missão precisa deles.",
