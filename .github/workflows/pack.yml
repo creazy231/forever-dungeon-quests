@@ -19,13 +19,22 @@ jobs:
           node-version: 24
       - name: Install Lua 5.1
         run: sudo apt-get update && sudo apt-get install -y lua5.1
+      # QuestieDB's Forever store, its latest release: without it the reference data has
+      # none of Forever's own quests, NPCs and items, and lint stops on every one of them
+      # ("... is not in data"). Polestar's pack template builds without it.
+      - name: Download QuestieDB Forever
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download --repo Questie/QuestieDB --pattern 'QuestieDB-*-Forever.zip' --dir "$RUNNER_TEMP"
+          unzip -q "$RUNNER_TEMP"/QuestieDB-*-Forever.zip -d "$RUNNER_TEMP/questie"
       - name: Install Polestar
         run: |
           git clone --depth 1 "https://github.com/fitzforge/polestar.git" "$RUNNER_TEMP/polestar"
           cd "$RUNNER_TEMP/polestar"
           npm link
           cargo build --release --locked --manifest-path rust/Cargo.toml -p forge
-          rust/target/release/forge data build --no-web-xp --no-web-zones
+          rust/target/release/forge data build --no-web-xp --no-web-zones --questie "$RUNNER_TEMP/questie/QuestieDB"
           echo "$RUNNER_TEMP/polestar/rust/target/release" >> "$GITHUB_PATH"
       - name: Lint
         run: forge guide lint --format github
